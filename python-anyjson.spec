@@ -5,6 +5,8 @@ Name:       python-%{module}
 Version:    0.3.3
 Release:    6
 Source0:    http://pypi.python.org/packages/source/a/anyjson/anyjson-%{version}.tar.gz
+# setuptools rejects use_2to3, and the module is still Python 2 syntax.
+Patch0:     anyjson-0.3.3-python3.patch
 License:    BSD
 Group:      Development/Python
 Url:        https://bitbucket.org/runeh/anyjson
@@ -22,6 +24,7 @@ Originally part of carrot (http://github.com/ask/carrot/)
 
 %prep
 %setup -q -c
+%autopatch -p0
 
 mv %{module}-%{version} python3
 
