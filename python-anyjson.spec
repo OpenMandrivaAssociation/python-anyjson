@@ -3,13 +3,13 @@
 Summary:    Python wrapper for JSON implementations
 Name:       python-%{module}
 Version:    0.3.3
-Release:    6
+Release:    7
 Source0:    http://pypi.python.org/packages/source/a/anyjson/anyjson-%{version}.tar.gz
 # setuptools rejects use_2to3, and the module is still Python 2 syntax.
 Patch0:     anyjson-0.3.3-python3.patch
 License:    BSD
 Group:      Development/Python
-Url:        https://bitbucket.org/runeh/anyjson
+Url:        https://pypi.org/project/anyjson/
 Suggests:	python-simplejson
 BuildRequires:	pkgconfig(python)
 BuildRequires:	python-setuptools
